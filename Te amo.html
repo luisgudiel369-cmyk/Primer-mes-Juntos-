@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Feliz Primer Mes Juntos❤️</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(to right, #ff758c, #ff7eb3);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    h1 {
+        color: white;
+        font-size: 3em;
+        text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+    p {
+        color: white;
+        font-size: 1.5em;
+        text-align: center;
+        max-width: 600px;
+    }
+    .heart {
+        position: absolute;
+        color: rgba(255,255,255,0.8);
+        font-size: 20px;
+        animation: float 6s infinite ease-in;
+    }
+    @keyframes float {
+        0% { transform: translateY(100vh) scale(1); opacity: 1; }
+        100% { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+    }
+</style>
+</head>
+<body>
+
+<h1>💖 ¡Feliz Primer Mes Juntos, Mi Amor! 💖</h1>
+<p>
+Hace un mes empezó nuestra historia, y aunque hoy estemos lejos,
+mi corazón está más cerca del tuyo que nunca.  
+Gracias por cada risa, cada mensaje,cada vez que me dices amor,cada foto,cada vez que nos imaginamos nuestras cosas. 
+Te amo como eres, te amo por cada vez que me apoyas, me das animos a seguir adelante y siempre voy a recordar cuando 
+empezamos a unir todas nuestras conexiones, Esos momentos siempre me van a sacar una sonrisa, y juntos podemos ante todo problema.
+Te amo con todo lo que soy. ❤️
+</p>
+
+<audio autoplay loop>
+    <source src="Amor Del Bueno-Reyli Barba.(letra)." type="audio/mpeg">
+</audio>
+
+<script>
+    function createHeart() {
+        const heart = document.createElement('div');
+        heart.classList.add('heart');
+        heart.innerHTML = '💖';
+        heart.style.left = Math.random() * 100 + 'vw';
+        heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+        document.body.appendChild(heart);
+        setTimeout(() => {
+            heart.remove();
+        }, 6000);
+    }
+    setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
